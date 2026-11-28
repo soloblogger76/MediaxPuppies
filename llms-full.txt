@@ -2,7 +2,7 @@
 
 > One line per page: title, URL and summary. Curated guide: https://mediapuppies.com/llms.txt
 
-Updated 2026-11-26.
+Updated 2026-11-29.
 
 ## Service, market and company pages
 
@@ -104,6 +104,7 @@ Updated 2026-11-26.
 - [A marketing agency for startups: what changes after you raise](https://mediapuppies.com/blog/marketing-agency-for-funded-startups/): Choosing a marketing agency for startups after a raise: what to buy, what to build in-house, and how to spend on acquisition without burning runway.
 - [Hiring a marketing agency as a small business: what it should look like](https://mediapuppies.com/blog/marketing-agency-for-small-business/): A marketing agency for small businesses has to work differently from one serving big brands. What a good engagement looks like, and when not to hire at all.
 - [Searching for a marketing agency near me: does location actually matter?](https://mediapuppies.com/blog/marketing-agency-near-me/): Typing "marketing agency near me" assumes proximity helps. When it genuinely does, when it costs you, and how to judge an agency in another city.
+- [Hiring a marketing or PPC agency: what 29 small business owners report about results, contracts, account access and leaving](https://mediapuppies.com/blog/marketing-agency-owner-reports-study/): Hiring a marketing agency? We coded 29 first-hand owner reports on paid ads, SEO and marketing: how they chose, the first months, reporting, access and leaving.
 - [How to run a marketing agency RFP without wasting six weeks](https://mediapuppies.com/blog/marketing-agency-rfp/): A marketing agency RFP usually tests presentation skill rather than media skill. A shorter brief, a paid audit task and three questions do a better job.
 - [Agency SLA: what to include, beyond "we will reply within 24 hours"](https://mediapuppies.com/blog/marketing-agency-sla/): What should be in an agency SLA: response times, reporting, account access, change approval, escalation and exit, plus how to treat performance guarantees.
 - [Marketing agency terms and conditions: what 20 agency contracts say about notice, minimum term and who owns the ad account](https://mediapuppies.com/blog/marketing-agency-terms-and-conditions/): We read 20 published marketing agency terms and conditions from the US, UK and Australia: notice, minimum term, ad account ownership, fee rises and more.
