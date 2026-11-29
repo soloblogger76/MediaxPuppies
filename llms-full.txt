@@ -2,7 +2,7 @@
 
 > One line per page: title, URL and summary. Curated guide: https://mediapuppies.com/llms.txt
 
-Updated 2026-11-29.
+Updated 2026-11-30.
 
 ## Service, market and company pages
 
@@ -192,6 +192,7 @@ Updated 2026-11-29.
 - [Do Google Ads work for small business? We coded 89 owners' own reports](https://mediapuppies.com/blog/google-ads-small-business-owners-study/): Do Google Ads work for small business? We coded 89 owner reports from public forums: 18% said it worked, 21% mixed, 51% said it did not.
 - [Google Ads vs Facebook ads: we checked whether 142 US local businesses on Facebook also run Google ads](https://mediapuppies.com/blog/google-ads-vs-facebook-ads/): Google Ads vs Facebook ads, checked: of 142 US local businesses with live Facebook ads, 64.1% had also shown Google ads in the last 30 days.
 - [Local Services Ads: the US listing above your search ads](https://mediapuppies.com/blog/google-local-services-ads-us/): How Google Local Services Ads work for US home service firms in 2026: lead costs by trade, the move into Google Ads, missed-call charges and verification.
+- [Google Merchant Center suspended: what 80 store owners report about misrepresentation, fixes, reviews and reinstatement](https://mediapuppies.com/blog/google-merchant-center-suspension-reports-study/): Google Merchant Center suspended? We coded 80 store owner reports: the reasons Google gave, what owners changed, how many reviews they used and who got back.
 - [Google or Meta first? The answer is usually obvious and usually ignored](https://mediapuppies.com/blog/google-or-meta-first/): Google or Meta ads first? The answer turns on whether demand for what you sell already exists, and on what budget each platform needs before it can work.
 - [How to structure a Google Search campaign that stays profitable](https://mediapuppies.com/blog/google-search-ads-structure/): A Google Search campaign structure that stays profitable: split by intent, separate brand, match types in practice, and the maintenance that keeps it so.
 - [Hiring your first media buyer: what the job ad should actually say](https://mediapuppies.com/blog/hiring-your-first-media-buyer/): Hiring a media buyer when you cannot evaluate the work yourself: what to test for, what to ignore on a CV, and the three months nobody budgets for.
