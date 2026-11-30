@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F6F5EF">
+<title>Meta pixel not tracking purchases? 55 store owner reports</title>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="dns-prefetch" href="https://connect.facebook.net">
+<link rel="preload" as="style" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap&v=2">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap&v=2" rel="stylesheet" media="print" onload="this.media='all';this.onload=null">
+<noscript><link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap&v=2" rel="stylesheet"></noscript>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/img/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/icon-180.png">
+<meta name="description" content="Meta pixel not tracking purchases? We coded 55 store owner reports: missing sales, duplicates, Ads Manager gaps and the few fixes that worked.">
+<meta property="og:site_name" content="Media Puppies">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Meta pixel not tracking purchases: what 55 store owners report about missing sales, duplicates and fixes">
+<meta property="og:description" content="Meta pixel not tracking purchases? We coded 55 store owner reports: missing sales, duplicates, Ads Manager gaps and the few fixes that worked.">
+<meta property="og:image" content="https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Meta pixel not tracking purchases: When the Meta pixel misses the sale, cover with a bar chart illustration">
+<meta property="og:url" content="https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meta pixel not tracking purchases: what 55 store owners report about missing sales, duplicates and fixes">
+<meta name="twitter:description" content="Meta pixel not tracking purchases? We coded 55 store owner reports: missing sales, duplicates, Ads Manager gaps and the few fixes that worked.">
+<meta name="twitter:image" content="https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/cover.jpg">
+<meta name="twitter:image:alt" content="Meta pixel not tracking purchases: When the Meta pixel misses the sale, cover with a bar chart illustration">
+<link rel="canonical" href="https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/">
+<style>
+html{scroll-behavior:smooth;overflow-x:hidden;overflow-x:clip;width:100%;max-width:100%}
+body{margin:0;background:#F6F5EF;color:#181C4F;font-family:'Satoshi',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip;width:100%;max-width:100%;position:relative}
+section,header,footer,nav{max-width:100vw}
+a{color:#181C4F;text-decoration:none}
+a:hover{color:#3038D8}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.5}}
+[data-sticky-cta]{display:none}
+@media (max-width:720px){[data-sticky-cta]{display:flex}[data-desktop-link]{display:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+article h2{font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(1.4rem,3vw,1.9rem);letter-spacing:-.02em;line-height:1.18;margin:48px 0 14px}
+article h3{font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.18rem;letter-spacing:-.01em;margin:32px 0 10px}
+article p{margin:0 0 18px;font-size:1.07rem;color:rgba(24,28,79,.78)}
+article ul,article ol{margin:0 0 18px;padding-left:22px;color:rgba(24,28,79,.78);font-size:1.07rem}
+article li{margin-bottom:9px}
+article strong{color:#181C4F}
+article a{color:#3038D8;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+article blockquote{margin:28px 0;padding:22px 26px;background:#FFFFFF;border-left:4px solid #FFAC1C;border-radius:0 16px 16px 0;box-shadow:0 12px 32px rgba(24,28,79,.07)}
+article blockquote p{margin:0;font-family:'Clash Display',sans-serif;font-weight:500;font-size:1.15rem;color:#181C4F}
+article table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:.98rem;background:#FFFFFF;border-radius:16px;overflow:hidden;box-shadow:0 12px 32px rgba(24,28,79,.07)}
+article th{text-align:left;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#3038D8;padding:14px 18px;border-bottom:1px solid rgba(24,28,79,.12)}
+article td{padding:14px 18px;border-bottom:1px solid rgba(24,28,79,.08);color:rgba(24,28,79,.78)}
+article tr:last-child td{border-bottom:none}
+</style>
+<link rel="stylesheet" href="/assets/css/site.css?v=20261016a">
+<style>
+.post-wrap{max-width:760px;margin:0 auto;padding-left:24px;padding-right:24px}
+.post-main{min-width:0}
+article h2{scroll-margin-top:92px}
+.post-hero{margin:28px 0 0}
+.post-hero img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 12px 32px rgba(24,28,79,.08)}
+.post-toc{margin:20px 0 0}
+.key-findings{margin:0 0 30px;padding:22px 24px;background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-left:5px solid #FFAC1C;border-radius:18px;box-shadow:0 12px 32px rgba(24,28,79,.06)}
+.key-findings .kf-title{margin:0 0 10px;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3038D8}
+.key-findings ul{margin:0;padding-left:20px}
+.key-findings li{margin-bottom:8px;color:#181C4F}
+.kf-foot{margin:12px 0 0!important;font-size:.88rem!important;color:rgba(24,28,79,.64)!important}
+.method-box{margin:0 0 26px;padding:20px 22px;background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:16px}
+.method-box dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0 0 12px;font-size:.98rem}
+.method-box dt{font-weight:700;color:#181C4F}
+.method-box dd{margin:0;color:rgba(24,28,79,.78)}
+.method-box p{font-size:.98rem}
+@media (max-width:520px){.method-box dl{grid-template-columns:1fr}.method-box dd{margin-bottom:6px}}
+.post-toc details{background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:18px;padding:16px 20px;box-shadow:0 12px 32px rgba(24,28,79,.06)}
+.post-toc summary{list-style:none;cursor:pointer;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3038D8}
+.post-toc ol{list-style:none;margin:12px 0 0;padding:0}
+.post-toc li{margin:0;border-left:2px solid rgba(24,28,79,.1)}
+.post-toc a{display:block;padding:6px 0 6px 12px;font-size:.92rem;line-height:1.35;color:rgba(24,28,79,.72)}
+.post-toc a:hover,.post-toc a.on{color:#3038D8}
+.post-toc li:has(a.on){border-left-color:#3038D8}
+@media (min-width:1100px){
+.post-wrap{max-width:1140px;display:grid;grid-template-columns:minmax(0,760px) 270px;justify-content:center;column-gap:56px;align-items:start}
+.post-head{grid-column:1;grid-row:1}
+.post-main{grid-column:1;grid-row:2}
+.post-more{grid-column:1}
+.post-toc{grid-column:2;grid-row:1/span 2;position:sticky;top:96px;margin:0;max-height:calc(100vh - 120px);overflow:auto}
+.post-toc summary{pointer-events:none;padding-right:0}
+.post-toc summary::after{display:none}
+}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Meta pixel not tracking purchases: what 55 store owners report about missing sales, duplicates and fixes", "description": "Meta pixel not tracking purchases? We coded 55 store owner reports: missing sales, duplicates, Ads Manager gaps and the few fixes that worked.", "image": {"@type": "ImageObject", "url": "https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/cover.jpg", "width": 1200, "height": 675, "caption": "Meta pixel not tracking purchases: When the Meta pixel misses the sale, cover with a bar chart illustration"}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Organization", "name": "Media Puppies", "url": "https://mediapuppies.com/author/media-puppies/", "sameAs": ["https://www.linkedin.com/company/mediapuppies/"]}, "publisher": {"@type": "Organization", "name": "Media Puppies", "logo": {"@type": "ImageObject", "url": "https://mediapuppies.com/assets/img/logo-full.png"}}, "mainEntityOfPage": "https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/", "isBasedOn": "https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/data.csv"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mediapuppies.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mediapuppies.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Meta pixel not tracking purchases: what 55 store owners report about missing sales, duplicates and fixes", "item": "https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my Meta pixel not tracking purchases?", "acceptedAnswer": {"@type": "Answer", "text": "In the 55 reports we coded, 19 owners saw no purchases in Ads Manager and 11 saw fewer than their orders. 12 said Events Manager or the Pixel Helper showed the purchase firing anyway, which often points to attribution in Ads Manager. Changes to the checkout, domain, apps or consent settings were the triggers owners named."}}, {"@type": "Question", "name": "Why does Meta show more purchases than Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Usually because the same order is reported twice: by the browser pixel and the Conversions API without a shared event ID, or by two copies of the pixel. 15 of the 55 owners reported duplicate or inflated purchases, and the Conversions API came up in 10 of those."}}, {"@type": "Question", "name": "Do the Pixel Helper and Test Events prove tracking works?", "acceptedAnswer": {"@type": "Answer", "text": "They show that an event fired. They do not show that Ads Manager will credit it to an ad. 12 owners in our reports said those tools showed the purchase while Ads Manager did not, and none of them reported a fix."}}, {"@type": "Question", "name": "How do owners fix Meta purchase tracking?", "acceptedAnswer": {"@type": "Answer", "text": "5 of the 55 owners reported a fix: removing a duplicate set of events, moving the checkout back to the store's own domain, switching tracking apps, correcting purchase code, and simply waiting a few hours. 7 said it was still broken after reinstalling, new pixels or new themes."}}, {"@type": "Question", "name": "Does broken purchase tracking hurt Meta campaigns?", "acceptedAnswer": {"@type": "Answer", "text": "Owners say it does. 25 of 55 said they could no longer trust ROAS or results in Ads Manager, and 6 said optimisation or learning suffered, including one who said a five day gap wiped the optimiser's learning."}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Meta pixel and Conversions API purchase tracking problems: 55 first-hand reports from store owners in a public forum, hand-coded (November 2026)", "description": "55 rows, one per report: source, thread and post IDs and URLs, year, country where stated, set-up, symptom, trigger named, Conversions API mentioned, test tools showed the purchase, outcome, what fixed it, effect on campaigns, ran Meta ads. No usernames. Collected by Media Puppies on 30 November 2026.", "url": "https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/#method", "creator": {"@type": "Organization", "name": "Media Puppies", "url": "https://mediapuppies.com/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "temporalCoverage": "2020-01-01/2026-11-30", "spatialCoverage": "Stated in 6 of the 55 reports (United States 4, Canada 1, United Kingdom 1); reports identifiably outside the United States, United Kingdom, Canada and Australia were excluded", "variableMeasured": ["source", "thread_id", "item_id", "thread_url", "item_url", "year", "country", "setup", "symptom", "trigger", "capi", "tests_ok", "outcome", "fix", "effect", "ran_ads", "merged_item_ids", "collected"], "isAccessibleForFree": true, "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/data.csv"}]}
+</script>
+<script src="/assets/js/consent.js?v=20261103a" defer></script>
+<script src="/assets/js/pixel.js?v=20261103a" defer></script>
+<script src="/assets/js/supabase-config.js?v=20260926a" defer></script>
+<script src="/assets/js/analytics.js?v=20261027b" defer></script>
+<script src="/assets/js/ga.js?v=20261103a" defer></script>
+</head>
+<body>
+<div data-progress style="position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,#3038D8,#FFAC1C);z-index:100;pointer-events:none"></div>
+
+<nav data-nav style="position:fixed;top:0;left:0;right:0;z-index:50;transform:translateZ(0);background:rgba(246,245,239,.96);border-bottom:1px solid rgba(24,28,79,.12);transition:box-shadow .3s ease">
+  <div style="max-width:1140px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:68px">
+    <a href="/" style="display:flex;align-items:center;gap:10px;color:#181C4F">
+      <img src="/assets/img/logo-mark-sm.webp" alt="Media Puppies" style="height:38px;width:auto;display:block" width="160" height="169" decoding="async">
+      <span style="font-family:'Clash Display',sans-serif;font-weight:700;font-size:clamp(1.05rem,3.5vw,1.3rem);letter-spacing:-.02em">Media Puppies</span>
+    </a>
+    <div style="display:flex;align-items:center;gap:28px">
+      <a data-desktop-link href="/services/" style="font-weight:700;font-size:.92rem">Services</a>
+      <a data-desktop-link href="/work/" style="font-weight:700;font-size:.92rem">Work</a>
+      <a data-desktop-link href="/careers/" style="font-weight:700;font-size:.92rem">Careers</a>
+      <a data-desktop-link href="/lead-generation/#leadForm" style="font-weight:700;font-size:.92rem">Contact</a>
+      <a href="/lead-generation/" data-magnet style="font-weight:700;font-size:.92rem;white-space:nowrap;background:#181C4F;color:#FFFFFF;padding:11px 22px;border-radius:999px;box-shadow:0 6px 18px rgba(24,28,79,.22);transition:background .15s ease" style-hover="background:#3038D8;color:#FFFFFF" aria-label="Start a project with Media Puppies">Get leads</a>
+    </div>
+  </div>
+</nav>
+
+<div class="post-wrap" style="padding-top:calc(68px + clamp(34px,6vw,58px))">
+<header class="post-head">
+    <a data-reveal="0" href="/blog/" style="display:inline-flex;align-items:center;gap:7px;font-size:.88rem;font-weight:700;color:#3038D8;margin-bottom:22px">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+      All articles
+    </a>
+    <div data-reveal="60" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3038D8;margin-bottom:14px">
+      <span>Performance Marketing</span>
+      <span style="width:4px;height:4px;border-radius:50%;background:rgba(24,28,79,.3)"></span>
+      <span style="color:rgba(24,28,79,.64)">8 min read</span>
+    </div>
+    <h1 data-reveal="120" style="font-family:'Clash Display',sans-serif;font-weight:700;font-size:clamp(2.1rem,4.4vw,3.2rem);line-height:1.08;letter-spacing:-.025em;margin:0">Meta pixel not tracking purchases: what 55 store owners report about missing sales, duplicates and fixes</h1>
+    <p data-reveal="200" style="margin:20px 0 0;font-size:1.14rem;color:rgba(24,28,79,.66)">We read public forum posts by store owners whose own Meta pixel or Conversions API was getting purchases wrong, and coded 55 of them. Most were missing sales. About a quarter were counting sales twice. Very few owners came back to say it was fixed.</p>
+    <div data-reveal="260" style="margin-top:26px;padding-top:22px;border-top:1px solid rgba(24,28,79,.12);display:flex;align-items:center;gap:12px">
+      <img src="/assets/img/icon-96.png" alt="" style="width:34px;height:34px;border-radius:50%;object-fit:contain" width="96" height="96">
+      <span style="font-size:.92rem;color:rgba(24,28,79,.78)"><a href="/author/media-puppies/" rel="author" style="color:#181C4F;font-weight:700">Media Puppies team</a> <a href="https://www.linkedin.com/company/mediapuppies/" target="_blank" rel="noopener" aria-label="Media Puppies on LinkedIn" style="display:inline-flex;vertical-align:-2px"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="display:block"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.4h-2.6V19h2.6V9.4zM5.8 5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM19.5 13.6c0-2.6-1.4-4.4-3.9-4.4-1.2 0-2.1.6-2.5 1.3V9.4h-2.5V19h2.6v-5c0-1.3.6-2.2 1.8-2.2 1.1 0 1.6.8 1.6 2.2v5h2.7v-5.4z"/></svg></a> &middot; <time datetime="2026-11-30">30 November 2026</time></span>
+    </div>
+    <figure class="post-hero"><picture><source srcset="/blog/meta-pixel-purchase-tracking-reports-study/cover.webp" type="image/webp"><img src="/blog/meta-pixel-purchase-tracking-reports-study/cover.jpg" alt="Meta pixel not tracking purchases: When the Meta pixel misses the sale, cover with a bar chart illustration" width="1200" height="675" fetchpriority="high" decoding="async"></picture></figure>
+</header>
+<nav class="post-toc" aria-label="Table of contents"><details open><summary>On this page</summary><ol><li><a href="#who-wrote-these-55-reports">Who wrote these 55 reports</a></li><li><a href="#meta-pixel-not-tracking-purchases-what-went-wrong">Meta pixel not tracking purchases: what went wrong</a></li><li><a href="#the-test-tools-said-it-worked">The test tools said it worked</a></li><li><a href="#duplicates-one-sale-two-purchases">Duplicates: one sale, two purchases</a></li><li><a href="#how-it-was-set-up-and-what-owners-blamed">How it was set up, and what owners blamed</a></li><li><a href="#what-fixed-it-for-the-5-who-said">What fixed it, for the 5 who said</a></li><li><a href="#what-it-did-to-the-ads">What it did to the ads</a></li><li><a href="#what-we-would-check-first">What we would check first</a></li><li><a href="#in-our-view-what-this-means-for-a-store-owner">In our view: what this means for a store owner</a></li><li><a href="#how-we-did-this">How we did this</a></li><li><a href="#questions-about-meta-purchase-tracking">FAQs</a></li></ol></details></nav>
+<script>(function(){var d=document.currentScript.previousElementSibling.firstChild;if(!window.matchMedia("(min-width:1100px)").matches)d.removeAttribute("open")})()</script>
+<section class="post-main" style="padding:20px 0 0">
+    <article>
+<div class="key-findings"><p class="kf-title">Key findings</p><ul><li>We coded 55 first-hand reports from store owners on the Shopify Community, written from 2020 to 2026, drawn from a random sample of 100 of the 153 topics that passed our screen. That is above our target of 40; Hacker News added none.</li><li>36 of the 55 owners (65.5%) had too few purchases in Ads Manager: none recorded (19), fewer than their store orders (11), or tracking that stopped after working (6). 15 (27.3%) had duplicate or inflated purchases, and 4 had wrong values.</li><li>12 owners (21.8%) said Events Manager, Test Events or the Pixel Helper showed the purchase firing while Ads Manager showed fewer or none. None of those 12 reported a fix.</li><li>The Conversions API came up in 10 of the 15 duplicate reports. Owners used the native Facebook and Instagram channel app in 21 cases and said nothing about their set-up in 28.</li><li>Only 12 of 55 said how it ended: 5 fixed, 7 still broken. 25 owners (45.5%) said they could no longer trust ROAS or results in Ads Manager, and 6 said optimisation or learning suffered.</li></ul><p class="kf-foot">Public forum posts by store owners about their own Meta pixel or Conversions API getting purchases wrong (Shopify Community via its public Discourse JSON; Hacker News via the public Algolia search API, which gave no qualifying report), read and hand-coded · 55 first-hand reports in 52 Shopify Community threads, 2020 to 2026, from a seeded random sample of 100 of the 153 screened topics. Screened from 1,207 Shopify topics returned by 38 searches (323 whose title names both a Meta or pixel term and a tracking or purchase term) and from 999 Hacker News comments, 631 posts and 4 threads. No repeat authors were found. · 30 November 2026 · <a href="#method">How we did this</a> · <a href="https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/data.csv" download>Download the data (CSV)</a></p></div>
+
+<p>When a store owner posts about a Meta pixel not tracking purchases, the usual complaint is simple: sales arrive in the store and Ads Manager does not show them. In the 55 first-hand reports we coded, 36 (65.5%) had too few purchases in Ads Manager, and 15 (27.3%) had the opposite problem, with sales counted twice or out of thin air.</p>
+<p>That is 55 reports, above our target of 40, all from the Shopify Community. Hacker News, our second source, gave none. Only 12 owners said how their case ended, and 5 of those said it was fixed. The fixes that did work were mostly small and specific. None of our own client or account data is in here, and our opinions are labelled.</p>
+
+<h2 id="who-wrote-these-55-reports">Who wrote these 55 reports</h2>
+<p>On 30 November 2026 we searched the Shopify Community and Hacker News, two public forums that load without a login. On Shopify, 153 topics passed our screen for a pixel or Conversions API purchase problem. That was more than we could hand-code closely, so we read a seeded random sample of 100, and 52 of them held at least one usable first-hand report. Agencies, developers, app makers, set-up questions and stores identifiably outside the US, UK, Canada and Australia were left out.</p>
+<p>The reports run from 2020 to 2026: 25 from 2022 to 2023 and 26 from 2024 on. 6 named a country: the US 4 times, Canada once and the UK once. 37 owners said they were running Meta ads when it happened.</p>
+
+<h2 id="meta-pixel-not-tracking-purchases-what-went-wrong">Meta pixel not tracking purchases: what went wrong</h2>
+<figure style="margin:30px 0"><img src="/blog/meta-pixel-purchase-tracking-reports-study/meta-pixel-purchase-symptoms.svg" alt="What went wrong with purchase tracking in 55 store owner reports about the Meta pixel and Conversions API" width="1000" height="700" loading="lazy" decoding="async"><figcaption style="margin-top:10px;font-size:.9rem;color:rgba(24,28,79,.64)">The main symptom in each of 55 first-hand reports from the Shopify Community, 2020 to 2026 (collected 30 November 2026).</figcaption></figure>
+<p>The largest group, 19 owners, saw no purchases at all in Ads Manager while orders kept coming in. 11 more saw some, but fewer than their store orders. 6 said tracking had worked for months or years and then stopped. A new store owner described the first weeks: <a href="https://community.shopify.com/t/why-isnt-facebook-accurately-tracking-my-stores-purchases/138656" rel="nofollow noopener">"In the first three weeks I had 30 sales but not a single one was shown in the ad manager."</a></p>
+<table>
+<thead><tr><th>Main symptom</th><th>Reports</th><th>Fixed</th><th>Still broken</th><th>Not said</th></tr></thead>
+<tbody>
+<tr><td>No purchases recorded in Ads Manager</td><td>19</td><td>2</td><td>1</td><td>16</td></tr>
+<tr><td>Duplicate or inflated purchases</td><td>15</td><td>1</td><td>1</td><td>13</td></tr>
+<tr><td>Fewer purchases than store orders</td><td>11</td><td>0</td><td>4</td><td>7</td></tr>
+<tr><td>Stopped after working before</td><td>6</td><td>2</td><td>1</td><td>3</td></tr>
+<tr><td>Wrong purchase value or currency</td><td>4</td><td>0</td><td>0</td><td>4</td></tr>
+</tbody>
+</table>
+<p>The undercount group stands out. None of the 11 owners who saw fewer purchases than orders reported a fix, and 4 of them said it was still broken. Some were told that a share of loss is normal with browser privacy and iOS. In our view, a small steady gap is normal; a gap that grows, or one that appears overnight, is a fault to chase.</p>
+
+<h2 id="the-test-tools-said-it-worked">The test tools said it worked</h2>
+<p>This was the pattern we did not expect. 12 owners (21.8%) said Events Manager, Test Events or the Pixel Helper showed the purchase firing, yet Ads Manager showed fewer purchases or none. Every check they knew how to run came back green. None of those 12 reported a fix, and 4 said it was still broken at their last post.</p>
+<p>One dropshipping owner counted 5 purchase events in Events Manager against 2 purchases in Ads Manager and wrote: <a href="https://community.shopify.com/t/meta-ads-purchases-not-matching-shopify-orders/581794" rel="nofollow noopener">"Because of that, my ROAS looks terrible even though sales are coming in."</a> Another, after a new campaign, said <a href="https://community.shopify.com/t/add-to-cart-and-purchase-not-getting-attributed-to-meta-advert/262537/2" rel="nofollow noopener">"we don't know which of our multiple ads to scale and which ones to turn off."</a></p>
+<p>In our view, these owners were often looking at two different questions. Events Manager answers "did Meta receive a purchase?" Ads Manager answers "which ad does Meta credit for it?", inside an attribution window. A purchase can arrive and still go uncredited when the buyer came from somewhere else, bought outside the window, or could not be matched to an ad click. Our guide to <a href="/blog/attribution-models-explained/">attribution models</a> covers why two systems can both be right about the same sale.</p>
+
+<h2 id="duplicates-one-sale-two-purchases">Duplicates: one sale, two purchases</h2>
+<p>15 owners reported purchases counted twice or more, or purchases that never happened. The Conversions API came up in 10 of those 15. The common story is a browser pixel and a server event both reporting the same order without a shared event ID, so Meta cannot tell they are the same sale. Several owners first learned about it from Meta's own deduplication warning.</p>
+<p>The other common cause is a second copy of the pixel. 5 of the 15 used the native Facebook and Instagram channel app and 2 used a third-party pixel app, sometimes with code added by hand as well. One owner added event codes by hand on top of the app, placed test orders and wrote: <a href="https://community.shopify.com/t/does-shopify-automatically-set-meta-event-codes-for-me-when-i-install-the-meta-pixel-to-my-website/377797" rel="nofollow noopener">"Today, I placed 4 test orders on my website, but the tracking data seems highly inaccurate."</a> Removing the hand-added events fixed it.</p>
+<p>In our view, duplicates are the more dangerous fault. A missing sale gets noticed within days because ROAS looks bad. A doubled sale makes ROAS look good, and budgets get raised on numbers that are not real. Our <a href="/blog/shopify-customer-events-tracking/">Shopify customer events tracking</a> guide walks through the duplicate check, and <a href="/blog/server-side-tracking-explained/">server-side tracking explained</a> covers event IDs and deduplication.</p>
+
+<h2 id="how-it-was-set-up-and-what-owners-blamed">How it was set up, and what owners blamed</h2>
+<table>
+<thead><tr><th>Set-up the owner described</th><th>Reports</th><th>Fixed</th><th>Still broken</th></tr></thead>
+<tbody>
+<tr><td>Shopify's Facebook and Instagram channel app</td><td>21</td><td>3</td><td>5</td></tr>
+<tr><td>Code pasted by hand (theme or checkout scripts)</td><td>4</td><td>1</td><td>0</td></tr>
+<tr><td>A third-party pixel or tracking app</td><td>2</td><td>0</td><td>0</td></tr>
+<tr><td>Not said</td><td>28</td><td>1</td><td>2</td></tr>
+</tbody>
+</table>
+<p>The native channel app was the most common set-up named, at 21 of 55. That reflects how most small stores install the pixel; it does not show the app is worse than the alternatives. More than half of the owners, 28, did not say how their pixel was installed, which makes outside help much harder.</p>
+<p>Only 12 owners (21.8%) named a trigger. Checkout or customer events changes, app changes, iOS, domain changes and Conversions API set-up came up twice each, and a consent banner and an off-site payment page once each. We expected theme changes to be a leading cause. No owner in the sample blamed one, although some tried a new theme as a fix and it did not help.</p>
+<p>The domain cases show how a quiet setting can break tracking. A UK owner turned on a Shopify instalment payment option that moved the checkout to a different domain, and said purchases stopped reaching Meta for five days and <a href="https://community.shopify.com/t/shop-pay-pay-in-3-switched-checkout-to-shop-app-broke-meta-pixel-attribution-tracking/570663" rel="nofollow noopener">"Meta's optimiser lost all learning data"</a>. Switching the checkout domain back fixed it. If your store depends on consent banners, our posts on <a href="/blog/uk-consent-mode-conversion-loss/">UK consent mode and conversion loss</a> and <a href="/blog/us-state-privacy-consent-conversions/">US state privacy laws</a> cover the other quiet way purchases go missing.</p>
+
+<h2 id="what-fixed-it-for-the-5-who-said">What fixed it, for the 5 who said</h2>
+<p>5 owners reported a fix, each a different one. One removed hand-added purchase events that doubled the app's own events. One moved the checkout back to the store's own domain. One switched from the native app to a third-party tracking app after server purchase events stopped arriving. One had a forum member correct the purchase code on the order page. And one did nothing: <a href="https://community.shopify.com/t/track-conversions-from-meta-ads-when-using-buy-buttons/418685/3" rel="nofollow noopener">"All I did was leave it for a few additional hours, so there must've been a lag."</a></p>
+<p>7 owners said it was still broken at their last post, usually after reinstalling the app, making a new pixel or changing theme, and often after contacting Meta support, Shopify support or both. All 5 fixes came from reports written in 2024 or later.</p>
+
+<h2 id="what-it-did-to-the-ads">What it did to the ads</h2>
+<figure style="margin:30px 0"><img src="/blog/meta-pixel-purchase-tracking-reports-study/meta-pixel-purchase-effects.svg" alt="What 55 store owners said purchase tracking problems did to their Meta campaigns" width="1000" height="516" loading="lazy" decoding="async"><figcaption style="margin-top:10px;font-size:.9rem;color:rgba(24,28,79,.64)">Effects on campaigns named in the 55 reports. One owner can name more than one; 37 said they were running Meta ads at the time.</figcaption></figure>
+<p>30 owners (54.5%) described an effect on their campaigns. The most common, named by 25 (45.5%), was that ROAS and results in Ads Manager could no longer be trusted, so they could not tell which ads to scale. 6 said optimisation or learning suffered: the campaign was optimising on bad purchase data, or lost its learning when purchases stopped. Our post on the <a href="/blog/meta-learning-phase-explained/">Meta learning phase</a> covers how delivery depends on a steady flow of conversion events, and our <a href="/blog/break-even-roas/">break-even ROAS</a> guide shows how to judge campaigns from store revenue while the tracking is wrong.</p>
+
+<h2 id="what-we-would-check-first">What we would check first</h2>
+<p>Each step comes from what went wrong or right in the 55 reports.</p>
+<ol>
+<li><strong>Write down how the pixel is installed.</strong> 28 of 55 owners never said, and every fix depended on knowing which copy was firing.</li>
+<li><strong>Count the copies.</strong> One pixel source per event, plus the Conversions API with a shared event ID. Duplicates were 15 of 55 reports, and the Conversions API came up in 10 of them.</li>
+<li><strong>Compare orders with purchases on the same days.</strong> Use Shopify orders, Events Manager and Ads Manager side by side. If Events Manager has the sale and Ads Manager does not, look at attribution before rebuilding the pixel.</li>
+<li><strong>Check after any checkout, domain, payment or app change.</strong> Those were the changes owners named. Place a real test order the same day.</li>
+<li><strong>Judge campaigns on store revenue while tracking is broken.</strong> 25 owners lost trust in ROAS; blended revenue against spend still works.</li>
+</ol>
+<p>Our <a href="/blog/facebook-ads-small-business-owners-study/">study of small business owners on Facebook ads</a> found tracking problems in 21 of 100 owner reports, and our study of <a href="/blog/meta-ad-account-restricted-reports-study/">restricted Meta ad accounts</a> shows the other way a store can lose its Meta data. For lead businesses, see <a href="/blog/meta-conversions-api-for-leads/">the Conversions API for leads</a>.</p>
+
+<h2 id="in-our-view-what-this-means-for-a-store-owner">In our view: what this means for a store owner</h2>
+<p>In our view, most of these cases had simple causes: a second copy of the pixel, a setting that moved the checkout, or a mix-up between "Meta received it" and "Meta credited the ad". The hard part was that owners had no way to see which, and support on both sides told them the set-up looked fine. That is why only 5 of 55 reported a fix.</p>
+<p>If your purchases look wrong, test with a real order before you change anything, and change one thing at a time. If you want a second pair of eyes, our <a href="/free-ad-account-audit/">free ad account audit</a> starts with tracking, and our <a href="/meta-ads-agency/">Meta ads</a> and <a href="/shopify-ads-agency/">Shopify ads</a> pages explain how we run accounts for stores.</p>
+
+<h2 id="how-we-did-this">How we did this</h2>
+<div class="method-box" id="method"><dl><dt>Source</dt><dd>Public forum posts by store owners about their own Meta pixel or Conversions API getting purchases wrong (Shopify Community via its public Discourse JSON; Hacker News via the public Algolia search API, which gave no qualifying report), read and hand-coded</dd><dt>Country</dt><dd>Stated in 6 of the 55 reports (United States 4, Canada 1, United Kingdom 1); reports identifiably outside the United States, United Kingdom, Canada and Australia were excluded</dd><dt>Collected</dt><dd>30 November 2026</dd><dt>Sample</dt><dd>55 first-hand reports in 52 Shopify Community threads, 2020 to 2026, from a seeded random sample of 100 of the 153 screened topics. Screened from 1,207 Shopify topics returned by 38 searches (323 whose title names both a Meta or pixel term and a tracking or purchase term) and from 999 Hacker News comments, 631 posts and 4 threads. No repeat authors were found.</dd><dt>Fields</dt><dd>Symptom, trigger the owner named, set-up (native channel app, code by hand, third-party app, Google Tag Manager, not said), Conversions API mentioned, test tools showed the purchase while Ads Manager did not, outcome (fixed, still broken at last post, unclear) and what fixed it, effect on campaigns, ran Meta ads, year, country where stated</dd><dt>Not used</dt><dd>Reddit: it blocked plain requests with HTTP 403 and a login redirect on 21 November 2026, so we did not try it again. No site was logged into.</dd></dl><p>This study uses the sources and rules of our owner studies from 21 to 30 November 2026. We used two public sources that load without a login: the Shopify Community, through its public JSON, and Hacker News, through its public search API. We did not work around any block, CAPTCHA or login, and used no paid tools.</p><p>On the Shopify Community we ran 41 searches such as "facebook pixel purchase", "pixel duplicate purchase", "conversions api purchase" and "pixel checkout extensibility"; 38 returned topics and some search pages hit a rate limit and were not retried. That gave 1,207 topics. Downloading was slow, so we kept the 323 whose title names both a Meta or pixel term and a tracking or purchase term, and screened their first posts for the pixel or Conversions API, a purchase word and a problem word. 153 passed. That was more than we could hand-code closely in one day, so we read a seeded random sample of 100 of them, with the original poster's later updates and any reply describing the writer's own store. On Hacker News, 28 comment searches returned 999 comments and 6 story searches 631 posts; 44 comments matched our filters and none was a first-hand report of a store's purchase tracking.</p><p>A report counts when the writer describes purchase tracking on their own store's pixel or Conversions API going wrong. We excluded agencies, freelancers, developers and app or tool vendors, posts about a client's store, how-to and set-up questions with no symptom, problems with other events only, non-English threads, and stores identifiably outside the US, UK, Canada and Australia. A post that only quotes Meta's deduplication warning is coded as a duplicate report. Each report was coded once, by one person.</p><p>Limits. Everything is self-reported, unchecked and one side of the story. People post when they are stuck and rarely come back, so 43 of the 55 never say how it ended. All 55 come from one help forum used mostly by small and often new Shopify stores. The random sample is 100 of 153 screened topics, so small groups are rough. Only 6 reports name a country. No usernames are stored; the data file holds thread and post links only.</p><p class="kf-foot"><a href="https://mediapuppies.com/blog/meta-pixel-purchase-tracking-reports-study/data.csv" download>Download the data (CSV)</a>. Free to reuse under CC BY 4.0 with a link to this page.</p></div>
+
+<h2 id="questions-about-meta-purchase-tracking">Questions about Meta purchase tracking</h2>
+<div style="display:grid;gap:12px;margin:22px 0 0"><details style="background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:18px;box-shadow:0 12px 32px rgba(24,28,79,.07);padding:22px 24px"><summary style="cursor:pointer;font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.06rem;list-style:none">Why is my Meta pixel not tracking purchases?</summary><p style="margin:12px 0 0;color:rgba(24,28,79,.72);font-size:.99rem">In the 55 reports we coded, 19 owners saw no purchases in Ads Manager and 11 saw fewer than their orders. 12 said Events Manager or the Pixel Helper showed the purchase firing anyway, which often points to attribution in Ads Manager. Changes to the checkout, domain, apps or consent settings were the triggers owners named.</p></details><details style="background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:18px;box-shadow:0 12px 32px rgba(24,28,79,.07);padding:22px 24px"><summary style="cursor:pointer;font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.06rem;list-style:none">Why does Meta show more purchases than Shopify?</summary><p style="margin:12px 0 0;color:rgba(24,28,79,.72);font-size:.99rem">Usually because the same order is reported twice: by the browser pixel and the Conversions API without a shared event ID, or by two copies of the pixel. 15 of the 55 owners reported duplicate or inflated purchases, and the Conversions API came up in 10 of those.</p></details><details style="background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:18px;box-shadow:0 12px 32px rgba(24,28,79,.07);padding:22px 24px"><summary style="cursor:pointer;font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.06rem;list-style:none">Do the Pixel Helper and Test Events prove tracking works?</summary><p style="margin:12px 0 0;color:rgba(24,28,79,.72);font-size:.99rem">They show that an event fired. They do not show that Ads Manager will credit it to an ad. 12 owners in our reports said those tools showed the purchase while Ads Manager did not, and none of them reported a fix.</p></details><details style="background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:18px;box-shadow:0 12px 32px rgba(24,28,79,.07);padding:22px 24px"><summary style="cursor:pointer;font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.06rem;list-style:none">How do owners fix Meta purchase tracking?</summary><p style="margin:12px 0 0;color:rgba(24,28,79,.72);font-size:.99rem">5 of the 55 owners reported a fix: removing a duplicate set of events, moving the checkout back to the store's own domain, switching tracking apps, correcting purchase code, and simply waiting a few hours. 7 said it was still broken after reinstalling, new pixels or new themes.</p></details><details style="background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:18px;box-shadow:0 12px 32px rgba(24,28,79,.07);padding:22px 24px"><summary style="cursor:pointer;font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.06rem;list-style:none">Does broken purchase tracking hurt Meta campaigns?</summary><p style="margin:12px 0 0;color:rgba(24,28,79,.72);font-size:.99rem">Owners say it does. 25 of 55 said they could no longer trust ROAS or results in Ads Manager, and 6 said optimisation or learning suffered, including one who said a five day gap wiped the optimiser's learning.</p></details></div>
+
+    </article>
+<script>(function(){var l=document.querySelectorAll('.post-toc a');if(!l.length||!('IntersectionObserver' in window))return;
+var m={};l.forEach(function(a){m[a.getAttribute('href').slice(1)]=a});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){l.forEach(function(a){a.classList.remove('on')});var a=m[e.target.id];if(a)a.classList.add('on')}})},{rootMargin:'-90px 0px -70% 0px'});
+document.querySelectorAll('article h2[id]').forEach(function(h){io.observe(h)})})()</script>
+
+    <aside aria-label="About the author" style="margin:40px 0 0;padding:22px 24px;background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:18px;box-shadow:0 12px 32px rgba(24,28,79,.06);display:flex;gap:16px;align-items:flex-start">
+      <img src="/assets/img/icon-96.png" alt="Media Puppies" width="56" height="56" loading="lazy" decoding="async" style="width:56px;height:56px;border-radius:50%;flex:none;object-fit:contain;background:#F6F5EF">
+      <div>
+        <div style="font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3038D8">About the author</div>
+        <p style="margin:6px 0 0;font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.1rem"><a href="/author/media-puppies/" rel="author" style="color:#181C4F">Media Puppies team</a></p>
+        <p style="margin:6px 0 0;font-size:.95rem;color:rgba(24,28,79,.72)">The paid media team at Media Puppies, based in Noida, India. We run Google, Meta and LinkedIn ads for businesses in the US, UK, Canada and Australia, and write about what we see in live ad accounts.</p>
+        <p style="margin:10px 0 0;font-size:.9rem;display:flex;gap:14px;align-items:center;flex-wrap:wrap"><a href="https://www.linkedin.com/company/mediapuppies/" target="_blank" rel="noopener" style="display:inline-flex;gap:6px;align-items:center;font-weight:700;color:#0A66C2"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="display:block"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.4h-2.6V19h2.6V9.4zM5.8 5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM19.5 13.6c0-2.6-1.4-4.4-3.9-4.4-1.2 0-2.1.6-2.5 1.3V9.4h-2.5V19h2.6v-5c0-1.3.6-2.2 1.8-2.2 1.1 0 1.6.8 1.6 2.2v5h2.7v-5.4z"/></svg> LinkedIn</a><a href="/author/media-puppies/" style="font-weight:700;color:#3038D8">All articles</a></p>
+      </div>
+    </aside>
+
+    <h2 data-reveal="0" style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.5rem;letter-spacing:-.02em;margin:56px 0 22px">Keep reading</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px;perspective:1400px">
+      <a href="/blog/meta-conversions-api-for-leads/" data-tilt data-rev="up" data-reveal="0" style="display:block;background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:20px;padding:26px 24px;box-shadow:0 12px 32px rgba(24,28,79,.07);will-change:transform;color:#181C4F">
+        <div style="font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3038D8;margin-bottom:10px">Performance Marketing</div>
+        <h3 style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.12rem;line-height:1.25;margin:0">Using Meta's Conversions API to optimise for qualified leads, not form fills</h3>
+      </a>
+      <a href="/blog/check-google-ads-conversion-tracking/" data-tilt data-rev="up" data-reveal="140" style="display:block;background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:20px;padding:26px 24px;box-shadow:0 12px 32px rgba(24,28,79,.07);will-change:transform;color:#181C4F">
+        <div style="font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3038D8;margin-bottom:10px">Performance Marketing</div>
+        <h3 style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.12rem;line-height:1.25;margin:0">A ten-minute check that your Google Ads conversion tracking counts the right things</h3>
+      </a>
+      <a href="/blog/meta-ad-account-restricted-reports-study/" data-tilt data-rev="up" data-reveal="280" style="display:block;background:#FFFFFF;border:1px solid rgba(24,28,79,.12);border-radius:20px;padding:26px 24px;box-shadow:0 12px 32px rgba(24,28,79,.07);will-change:transform;color:#181C4F">
+        <div style="font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3038D8;margin-bottom:10px">Performance Marketing</div>
+        <h3 style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:1.12rem;line-height:1.25;margin:0">Facebook ad account disabled or restricted: what 98 advertisers report about the cause, the review and the outcome</h3>
+      </a>
+    </div>
+</section>
+</div>
+
+<footer style="padding:8px 0 100px;font-size:.88rem;color:rgba(24,28,79,.66)">
+  <div style="max-width:1140px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center">
+    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+      <img src="/assets/img/logo-full-sm.webp" alt="Media Puppies" style="height:48px;width:auto;display:block" width="420" height="180" decoding="async" loading="lazy">
+      <span>Noida, Delhi NCR · India</span>
+    </div>
+    <div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+      <a href="/performance-marketing/" style="font-weight:700">Performance Marketing</a>
+      <a href="/seo-services/" style="font-weight:700">SEO</a>
+      <a href="/ai-automation/" style="font-weight:700">AI Automation</a>
+      <a href="/services/" style="font-weight:700">Services</a>
+      <a href="/pricing/" style="font-weight:700">Pricing</a>
+      <a href="/work/" style="font-weight:700">Work</a>
+      <a href="/about/" style="font-weight:700">About</a>
+      <a href="/faq/" style="font-weight:700">FAQ</a>
+      <a href="/careers/" style="font-weight:700">Careers</a>
+      <a href="/lead-generation/#leadForm" style="font-weight:700">Contact</a>
+    </div>
+    <span style="display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap"><a href="mailto:info@mediapuppies.com" style="font-weight:700;color:#181C4F;display:inline-flex;align-items:center;gap:6px"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="#3038D8" stroke-width="2" style="display:block;flex:none"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>info@mediapuppies.com</a></span>
+    <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:.82rem">
+      <a href="/tools/" style="color:rgba(24,28,79,.78)">Free tools</a>
+      <a href="/cac-calculator/" style="color:rgba(24,28,79,.78)">CAC calculator</a>
+      <a href="/blog/" style="color:rgba(24,28,79,.78)">Blog</a>
+      <a href="/privacy-policy/" style="color:rgba(24,28,79,.78);text-decoration:underline">Privacy &amp; Terms</a>
+      <span>© 2026 Media Puppies</span>
+    </div>
+  </div>
+</footer>
+
+
+<div data-sticky-cta style="position:fixed;left:0;right:0;bottom:0;z-index:60;transform:translateZ(0);padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#F6F5EF;border-top:1px solid rgba(24,28,79,.12);box-shadow:0 -10px 30px rgba(24,28,79,.12)">
+  <a href="/lead-generation/" style="display:flex;align-items:center;justify-content:center;gap:10px;width:100%;box-sizing:border-box;font-weight:700;font-size:1.02rem;color:#FFFFFF;background:linear-gradient(180deg,#3A43E8,#3038D8);padding:15px 24px;border-radius:999px;box-shadow:0 10px 26px rgba(48,56,216,.32), inset 0 1px 0 rgba(255,255,255,.25)" style-hover="color:#FFFFFF">Start a project</a>
+</div>
+<script src="/assets/js/main.js?v=20261016b" defer></script>
+
+</body>
+</html>
