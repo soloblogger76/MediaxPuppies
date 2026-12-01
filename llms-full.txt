@@ -2,7 +2,7 @@
 
 > One line per page: title, URL and summary. Curated guide: https://mediapuppies.com/llms.txt
 
-Updated 2026-11-30.
+Updated 2026-12-01.
 
 ## Service, market and company pages
 
@@ -249,6 +249,7 @@ Updated 2026-11-30.
 - [Plumber leads in 2026: what a Google Ads click, a Local Services Ads lead and an Angi lead cost](https://mediapuppies.com/blog/plumber-leads-google-ads-vs-lsa-vs-angi/): Google LSA for plumbers vs Google Ads vs Angi: what a plumbing click, an LSA lead and an Angi lead cost in the US, from our studies.
 - [PPC agency CPC in 2026: what agencies pay per click for their own clients in the US, UK, Canada and Australia](https://mediapuppies.com/blog/ppc-agency-keywords-cpc/): PPC agency CPC from 200 Ahrefs keywords in the US, UK, Canada and Australia: what agencies pay per click to win clients, by country and search type.
 - [PPC campaign management: what it involves day to day, weekly and monthly](https://mediapuppies.com/blog/ppc-campaign-management/): What PPC campaign management involves: the daily, weekly and monthly tasks in Google and Meta ads, who should own them, and what a good report shows.
+- [Google Ads and Meta click fraud: what 76 advertisers report about bots, junk clicks and refunds](https://mediapuppies.com/blog/ppc-click-fraud-reports-study/): Google Ads click fraud, in advertisers' words: 76 reports coded for where the junk clicks came from, the evidence owners saw and who got money back.
 - [Product photos that work in ads (not the ones from your shoot)](https://mediapuppies.com/blog/product-photography-for-ads/): Why catalogue shoots underperform in paid social, what product photography for ads looks like in Indian feeds, and how to produce it cheaply.
 - [Reading an agency media plan line by line](https://mediapuppies.com/blog/reading-a-media-plan/): A media plan is easy to approve and hard to read. What each line commits you to, the assumptions buried in the forecast, and five questions to ask first.
 - [Real estate ad creative: what gets site visits, not just enquiries](https://mediapuppies.com/blog/real-estate-ad-creative/): Real estate ad creative in India mostly produces cheap, cold leads. The formats, hooks and offers that bring buyers who actually visit the site.
