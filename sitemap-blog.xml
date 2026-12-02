@@ -2071,4 +2071,11 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://mediapuppies.com/blog/google-ads-conversion-tracking-reports-study/cover.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://mediapuppies.com/blog/meta-ad-rejected-reports-study/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://mediapuppies.com/blog/meta-ad-rejected-reports-study/cover.jpg</image:loc></image:image>
+  </url>
 </urlset>

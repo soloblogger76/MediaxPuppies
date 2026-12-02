@@ -2,7 +2,7 @@
 
 > One line per page: title, URL and summary. Curated guide: https://mediapuppies.com/llms.txt
 
-Updated 2026-12-01.
+Updated 2026-12-02.
 
 ## Service, market and company pages
 
@@ -227,6 +227,7 @@ Updated 2026-12-01.
 - [Media buyer, performance marketer, growth manager: the real differences](https://mediapuppies.com/blog/media-buyer-vs-performance-marketer/): Media buyer vs performance marketer vs growth manager: what each title actually owns, which one your business needs first, and why the wrong hire stalls.
 - [Ad account disabled? The recovery playbook](https://mediapuppies.com/blog/meta-ad-account-ban-recovery/): Meta ad account restricted? What to do in the first hour, how to write an appeal that works, and the habits that keep accounts alive afterwards.
 - [Facebook ad account disabled or restricted: what 98 advertisers report about the cause, the review and the outcome](https://mediapuppies.com/blog/meta-ad-account-restricted-reports-study/): Facebook ad account disabled? We coded 98 first-hand reports: what was restricted, the reason given, the review path, how long it took and who got access back.
+- [Facebook ad rejected: what 17 advertisers report about Meta ad review, appeals and policy reasons](https://mediapuppies.com/blog/meta-ad-rejected-reports-study/): Facebook ad rejected? We coded 17 first-hand advertiser reports for the policy reason Meta gave, appeals, what owners changed and how it ended.
 - [How much should you actually spend on Meta Ads in India?](https://mediapuppies.com/blog/meta-ads-budget-india/): How to set a Meta ads budget in India from your own margins rather than a figure someone quoted: what a customer is worth, backwards to a monthly number.
 - [The 14-point checklist we run before any Meta campaign goes live](https://mediapuppies.com/blog/meta-ads-pre-launch-checklist/): A Meta Ads checklist to work through before launch day, tracking, creative, audiences, budget and policy, so week one buys data and not mistakes.
 - [Does Meta Advantage+ work? We found only 10 advertisers' own reports](https://mediapuppies.com/blog/meta-advantage-plus-advertiser-reports-study/): Does Meta Advantage+ work? We looked for 40 first-hand advertiser reports and found 10. None said it worked, 4 were mixed and 4 said it did not.
