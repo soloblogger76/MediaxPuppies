@@ -2,7 +2,7 @@
 
 > One line per page: title, URL and summary. Curated guide: https://mediapuppies.com/llms.txt
 
-Updated 2026-12-02.
+Updated 2026-12-09.
 
 ## Service, market and company pages
 
@@ -188,6 +188,7 @@ Updated 2026-12-02.
 - [How much does Google Ads cost for home services? We priced 169 keywords in 8 trades.](https://mediapuppies.com/blog/google-ads-cost-home-services/): Google Ads cost for US home services, measured: CPCs for 169 keywords across 8 trades, from emergency plumber to locksmith. Free data download.
 - [Google Ads CPC by country: US vs UK vs Canada vs Australia, and why Ahrefs and Semrush disagree on price](https://mediapuppies.com/blog/google-ads-cpc-by-country/): Google Ads CPC by country for the US, UK, Canada and Australia from 1,800 Ahrefs keywords, and 52 US keywords where Ahrefs and Semrush disagree.
 - [Google Ads for small business: does it work, and how to start small](https://mediapuppies.com/blog/google-ads-for-small-business/): Is Google Ads worth it for a small business? When it works, how to set a starting budget, which campaigns to skip first and how to judge the first 90 days.
+- [Google Ads overspend and surprise charges: what 19 advertisers report about budgets, bills and refunds](https://mediapuppies.com/blog/google-ads-overspend-billing-reports-study/): Google Ads overspend and surprise charges: we coded 19 first-hand advertiser reports for what happened, who got money back and what it did to trust.
 - [Quality Score: what it actually rewards](https://mediapuppies.com/blog/google-ads-quality-score/): How Google Ads Quality Score works in practice, which of its three parts you can influence, and what a low score is really telling you about the account.
 - [Reading the Google Ads search terms report: a weekly routine that stops wasted spend](https://mediapuppies.com/blog/google-ads-search-terms-report/): The search terms report shows what people actually typed before clicking your ad. A weekly routine for what to add, what to exclude and what to leave alone.
 - [Do Google Ads work for small business? We coded 89 owners' own reports](https://mediapuppies.com/blog/google-ads-small-business-owners-study/): Do Google Ads work for small business? We coded 89 owner reports from public forums: 18% said it worked, 21% mixed, 51% said it did not.
