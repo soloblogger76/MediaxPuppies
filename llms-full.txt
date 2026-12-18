@@ -2,7 +2,7 @@
 
 > One line per page: title, URL and summary. Curated guide: https://mediapuppies.com/llms.txt
 
-Updated 2026-12-16.
+Updated 2026-12-19.
 
 ## Service, market and company pages
 
@@ -133,6 +133,7 @@ Updated 2026-12-16.
 - [When Indian ad costs rise and fall through the year](https://mediapuppies.com/blog/ad-cost-seasonality-india/): The seasonal pattern of ad costs in India, which months are expensive, which are cheap, and how to plan budget and audience building around it.
 - [Hooks that earn the first three seconds](https://mediapuppies.com/blog/ad-creative-hooks/): Ad hooks that stop the scroll on Meta and YouTube, the opening patterns that work in Indian feeds, and the tired ones worth retiring now.
 - [Frequency: the number that explains most 'sudden' performance drops](https://mediapuppies.com/blog/ad-frequency-fatigue/): How to read ad frequency on Meta, what the thresholds really mean for Indian audiences, and how to fix fatigue without simply adding budget.
+- [Traffic but no sales: what 64 owners report about ads that bring clicks and no orders](https://mediapuppies.com/blog/ads-traffic-no-sales-reports-study/): Getting traffic but no sales from ads? We coded 64 owner reports: how many visits they had, where buyers stopped, what they blamed and what they changed.
 - [Advertising in Canada: what Indian export brands should know](https://mediapuppies.com/blog/advertising-in-canada/): Advertising in Canada looks like the US and is not. Bilingual requirements, anti-spam law, provincial privacy rules and a thinner auction all change the plan.
 - [Retainer, percentage or performance: which fee model is against you](https://mediapuppies.com/blog/agency-fee-models-explained/): Agency fee structure compared: retainer, percentage of media spend and pay per lead or performance deals, and which model works with your interests.
 - [Agency, in-house or freelancer: which one at which stage](https://mediapuppies.com/blog/agency-vs-inhouse-vs-freelancer/): Marketing agency vs in-house vs freelancer: an honest comparison of what each one costs, what each is good at, and how to make the decision this week.
