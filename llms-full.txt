@@ -2,7 +2,7 @@
 
 > One line per page: title, URL and summary. Curated guide: https://mediapuppies.com/llms.txt
 
-Updated 2026-12-19.
+Updated 2026-12-22.
 
 ## Service, market and company pages
 
@@ -40,7 +40,7 @@ Updated 2026-12-19.
 - [Reporting](https://mediapuppies.com/reporting/): What Media Puppies reporting actually looks like: a weekly written note with the decisions in it, a monthly call, and a dashboard you can open any time.
 - [Real Estate Lead Generation Agency](https://mediapuppies.com/real-estate-lead-generation-agency/): A real estate lead generation agency measured on site visits, not enquiries. Budget-qualified leads, RERA-compliant creative, follow-up that gets there first.
 - [Performance Marketing FAQ, Straight Answers](https://mediapuppies.com/faq/): Straight answers on what performance marketing costs, how long paid ads take, who owns your ad account, and telling a good agency from a confident one.
-- [Media Puppies team: author profile](https://mediapuppies.com/author/media-puppies/): The Media Puppies team writes about Google Ads, Meta ads, LinkedIn ads and lead generation from what we see in live ad accounts. Profile and articles.
+- [Media Puppies team: author profile](https://mediapuppies.com/author/media-puppies/): The Media Puppies team writes about Google Ads, Meta ads, LinkedIn ads and lead generation and publishes original research with open data. Profile and articles.
 - [Meta Ads Creative Designer (Remote, Full-time)](https://mediapuppies.com/meta-ads-creative-designer/): Join Media Puppies as a Meta Ads Creative Designer: make static, video and UGC-style ads for Facebook and Instagram, and see which ones sell. Remote, full-time.
 - [Original research](https://mediapuppies.com/research/): Original data on Meta and Google ads that you will not find elsewhere: what advertisers actually run, collected and analysed by the Media Puppies team. Free to reuse with a link.
 - [Performance Marketing Agency in Gurugram, Meta & Google Ads](https://mediapuppies.com/performance-marketing-agency-gurgaon/): Performance marketing agency working with Gurugram D2C brands, real estate developers and clinics. Meta and Google ads run for profit.
@@ -302,7 +302,7 @@ Updated 2026-12-19.
 - [White label reporting: how to build white label reports clients trust](https://mediapuppies.com/blog/white-label-reporting/): White label reporting explained: what goes in white label reports, a free PPC report template, a monthly workflow, tools, leaks and the questions to ask a partner.
 - [White label reporting tools compared: what 20 vendors promise, and where white label starts](https://mediapuppies.com/blog/white-label-reporting-tools-study/): White label reporting tools compared: we read the white label and pricing pages of 20 vendors and coded branding, plans, prices, trials and connectors.
 - [Why agencies lose clients (it is almost never the results)](https://mediapuppies.com/blog/why-agencies-lose-clients/): Why agencies lose clients, written by one: seven patterns from inherited accounts, and almost none of them are about the results themselves.
-- [7 reasons your cost per lead is high (that aren't the algorithm)](https://mediapuppies.com/blog/why-cost-per-lead-is-high/): Leads getting more expensive every month? The seven causes we find in almost every account audit, in the order worth fixing. Mostly it is not your targeting.
+- [7 reasons your cost per lead is high (that aren't the algorithm)](https://mediapuppies.com/blog/why-cost-per-lead-is-high/): Leads getting more expensive every month? Seven common causes, how to tell which one you have, and the order worth fixing them in. Mostly it is not your targeting.
 - [YouTube ads for Indian businesses: where they actually fit](https://mediapuppies.com/blog/youtube-ads-india/): Where YouTube ads in India actually fit for D2C and lead generation, campaign types, creative for skippable formats, and what results to expect.
 - [Zero to first sale: launching a D2C brand in India on a small budget](https://mediapuppies.com/blog/zero-to-first-sale-d2c/): A practical sequence for launching a D2C brand in India, what to build before spending, the first campaign, and how to read whether demand exists.
 
@@ -333,6 +333,7 @@ Updated 2026-12-19.
 
 ## Articles: SEO
 
+- [Can AI read your agency's website? We checked 182 agency sites for AI search](https://mediapuppies.com/blog/agency-websites-ai-search-study/): Are agency websites ready for AI search? We checked 182 US, UK, Canadian and Australian agency sites for AI crawler rules, llms.txt, schema and text.
 - [Arabic or English? Where UAE search leads actually come from](https://mediapuppies.com/blog/arabic-english-seo-uae/): Whether a UAE business needs Arabic SEO, how to run a bilingual site without duplicate-content problems, and when translation wastes the budget.
 - [SEO for Indian manufacturers and exporters](https://mediapuppies.com/blog/b2b-manufacturer-seo-india/): SEO for manufacturers and exporters in India: how industrial buyers search, why product pages beat a brochure site, and what wins real enquiries.
 - [Blog or service pages? Where to put your effort first](https://mediapuppies.com/blog/blog-vs-service-pages/): Blog or service pages first? Why businesses write articles when they need service pages, and how to tell which one a keyword actually deserves.
