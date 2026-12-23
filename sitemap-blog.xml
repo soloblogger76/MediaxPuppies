@@ -2134,4 +2134,11 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://mediapuppies.com/blog/ppc-media-buyer-job-ads-study/cover.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://mediapuppies.com/blog/ppc-agencies-own-ads-study/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://mediapuppies.com/blog/ppc-agencies-own-ads-study/cover.jpg</image:loc></image:image>
+  </url>
 </urlset>
